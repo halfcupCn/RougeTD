@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "ms-dotnettools.csharp",
+    "Unity.unity-debug",
+    "kleber-swf.unity-code-snippets",
+    "eamodio.gitlens"
+  ],
+  "unwantedRecommendations": []
+}

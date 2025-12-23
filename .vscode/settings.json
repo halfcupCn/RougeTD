@@ -1,0 +1,17 @@
+{
+  "csharp.suppressDotnetRestoreNotification": true,
+  "files.exclude": {
+    "**/Library": true,
+    "**/Temp": true,
+    "**/obj": true,
+    "**/Build": true
+  },
+  "search.exclude": {
+    "**/Library": true,
+    "**/Temp": true,
+    "**/obj": true,
+    "**/Build": true
+  },
+  "editor.formatOnSave": false,
+  "editor.defaultFormatter": "ms-dotnettools.csharp"
+}
